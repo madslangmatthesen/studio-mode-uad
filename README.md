@@ -1,4 +1,12 @@
 # studio-mode-uad
+Shortcuts for turning UAD background processes on and off.
+
+Got tired of UA's bloatware taking up RAM all the time, but didn't want to manually shut them down. 
+Made two scripts for turning them on and off. Can be added as shortcuts. You could probably also make them location-based if you want them to only turn on in your studio.
+
+<img width="308" height="78" alt="Screenshot 2026-12-21 at 08 26 30" src="https://github.com/user-attachments/assets/64cf3b6f-d702-41c3-863a-83580b54bd67" />
+
+
 Guide + bash script for starting and stopping UAD and SSL360 processes using Shortcuts on Mac
 
 ## Guide for using: 
