@@ -7,9 +7,8 @@ Made two scripts for turning them on and off. Can be added as shortcuts. You cou
 <img width="308" height="78" alt="Screenshot 2026-12-21 at 08 26 30" src="https://github.com/user-attachments/assets/64cf3b6f-d702-41c3-863a-83580b54bd67" />
 
 
-Guide + bash script for starting and stopping UAD and SSL360 processes using Shortcuts on Mac
 
-## Guide for using: 
+## Use-guide: 
 1. download the ´ua-start.sh´ and ´ua-stop.sh´
 2. edit both to include the programs you use (currently has SSL360 core, UA Connect, UA Mixer Engine and UA Mixer Helper).
 3. add them to /Users/[USERNAME]/Scripts/
